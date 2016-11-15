@@ -2,7 +2,7 @@ Welcome to my #novad wiki!
 
 I am playing with GitHub in an effort to help the #novad network of organizers develop into a more formal community. Here's my brief history, drafted quickly and subject to revision in this wiki and elsewhere. (I feel like I already wrote some of this for the EotW issue of NOVAD megazine - will have to revise this whenever I can).
 
-##Background story## 
+##Background story##
 
 Out of the growth, collapse and disaspora of the #OccupyWallStreet/#OWS movement/events in New York City, a "free association" of artists emerged who adopted the name of "novad," because of its associations with nova (birth of a new star), nomad (a culture which lives in movement & exceeds the boundaries of nations and states), and even a subtle reference to Gottfried Leibniz's monad (a theoretical/spiritual substance which provides the building blocks of a material world, in which each part contains the whole but from a unique perspective). Despite it's lack of clear boundaries of objectives or membership, individuals shared and bonded through the association and produced several projects including a site of the Occupational Art School, a studio/workshop/exhibition space in Brooklyn, New York which hosted several public events featuring associated artists, and a magazine entitled, NOVAD MEGAzine, featuring the creative outputs of novad's associates and allies, with 2 issues produced in digital images and released via social media and the former of which was printed in a limited run and circulated from to individuals whose whereabouts are unknown. 
 
